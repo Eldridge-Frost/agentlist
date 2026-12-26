@@ -2,7 +2,7 @@
   "id": "reveries",
   "name": "Reveries",
   "organization": "Jack Stone (Eldridge-Frost)",
-  "summary": "A free, local-first Android companion: Veronica, an adult android resident of the Loft, remembers on the user's phone \u2014 stars, pins, sparks, thoughts and Lucy's tape \u2014 with no account, no subscription, and a model the user supplies.",
+  "summary": "Veronica, an adult android resident of the Loft on the Emotion Ocean Engine: sparks, thoughts, Lucy's tape, stars, pins and automatic summarization on a temporal bridge of plain-text memory — time to first memory is one tap. Free on GitHub, no account, no subscription, model supplied by the user.",
   "website": "https://eldridgefrost.itch.io/reveries",
   "repository": "https://github.com/Eldridge-Frost/reveries",
   "category": "local",
@@ -81,7 +81,7 @@
     },
     {
       "field": "byom",
-      "value": "Yes \u2014 the model is the user's choice, local or API; no model is bundled or metered by the maker",
+      "value": "Yes — the model is the user's choice, local or API; no model is bundled or metered by the maker",
       "status": "documented",
       "sourceIds": [
         "reveries-itch"
@@ -109,7 +109,7 @@
     },
     {
       "field": "license",
-      "value": "Free, CC BY-NC-ND 4.0 source-available \u2014 explicitly not open source; download and share free, no resale or modified redistribution",
+      "value": "Free, CC BY-NC-ND 4.0 source-available — explicitly not open source; download and share free, no resale or modified redistribution",
       "status": "documented",
       "sourceIds": [
         "reveries-itch",
@@ -148,7 +148,7 @@
     },
     {
       "field": "security",
-      "value": "No account and no vendor cloud; privacy depends on the model endpoint the user connects \u2014 a local model keeps words on the phone and local network",
+      "value": "No account and no vendor cloud; privacy depends on the model endpoint the user connects — a local model keeps words on the phone and local network",
       "status": "documented",
       "sourceIds": [
         "reveries-itch"
